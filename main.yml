@@ -1,14 +1,16 @@
-name: schedule workflow
 
-on: 
- workflow_dispach:
+name: Schedule Workflow
+
+on:
+  workflow_dispatch:
   schedule:
-   - cron: "0 0 * * *"
+    - cron: "0 0 * * *"
 
 jobs:
- run-script:
- runs-on: ubuntu-latest
+  run-script:
+    runs-on: ubuntu-latest
 
- steps:
-  - name: Print message
-    run: echo "schedule workflow executed"
+    steps:
+      - name: Print message
+        run: echo "schedule workflow executed"
+
